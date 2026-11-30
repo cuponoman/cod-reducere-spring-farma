@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-spring-farma",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Spring Farma",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "spring-farma",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-spring-farma.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/spring-farma"
+}
